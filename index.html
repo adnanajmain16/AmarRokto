@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Welcome - AMAR ROKTO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="app">
+    <header>
+      <a class="brand" href="index.html">
+        <div class="logo">
+          <img src="WhatsApp Image 2025-12-17 at 00.03.40_822dc5b3.jpg" width="50" height="50" alt="Amar Rokto logo">
+        </div>
+        <div>
+          <div style="font-weight:800">AMAR ROKTO</div>
+          <div style="font-size:12px;color:var(--muted)">রক্তদাতা খুঁজুন • যোগ দিন • শেয়ার করুন</div>
+        </div>
+      </a>
+      <nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html">Log In</a>
+        <a href="search.html">Search Donor</a>
+      </nav>
+    </header>
+
+   <!-- Hero section -->
+<div style="
+    min-height: 100vh;
+    width: 100vw;                 /* full viewport width */
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;           /* break out of .app container */
+    margin-right: -50vw;
+    background:
+      linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+      url('Screenshot\ 2025-12-17\ 095626.png') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 40px 16px;
+">
+
+  <h1 style="
+      color: #ffffff;
+      font-size: clamp(3rem, 10vw, 6rem);
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-weight: 900;
+      text-shadow: 2px 2px 15px rgba(104, 7, 7, 0.7);
+  ">
+    AMAR ROKTO
+  </h1>
+
+  <p style="
+      color: #ececec;
+      font-size: clamp(1.2rem, 4vw, 2rem);
+      margin: 10px 0 40px 0;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 10px rgba(0,0,0,0.5);
+  ">
+    Donate Blood, Save Life
+  </p>
+
+      <div>
+        <a href="register.html" style="
+            text-decoration: none;
+            color: white;
+            background: #d90429;
+            padding: 18px 50px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(217, 4, 41, 0.4);
+            border: 2px solid transparent;
+            margin-right: 15px;
+            display: inline-block;
+        "
+        onmouseover="this.style.transform='scale(1.1)'; this.style.backgroundColor='#b90322';"
+        onmouseout="this.style.transform='scale(1)'; this.style.backgroundColor='#d90429';">
+          BECOME A DONOR
+        </a>
+
+        <a href="login.html" style="
+            text-decoration: none;
+            color: white;
+            background: #333333;
+            padding: 18px 50px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 2px solid transparent;
+            display: inline-block;
+        "
+        onmouseover="this.style.transform='scale(1.1)'; this.style.backgroundColor='#000000';"
+        onmouseout="this.style.transform='scale(1)'; this.style.backgroundColor='#333333';">
+          LOG IN
+        </a>
+      </div>
+    </div>
+
+    <!-- About / Info / Contact section below hero -->
+    <main style="background:#f9fafb; width:100%; box-sizing:border-box; padding:24px 18px;">
+      <div style="max-width:1100px; margin:0 auto;">
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px">
+          <div class="panel">
+            <h3 style="margin:0 0 8px 0">About Blood Donation</h3>
+            <p style="color:var(--muted);margin:0">
+              রক্তদান একটি মহতী কাজ। প্রতি ডোনেশন বহু জীবন বাঁচাতে পারে — পর্যাপ্ত বিশ্রাম, সঠিক খাদ্য ও চিকিৎসকের পরামর্শ নিয়ে রক্তদান করা উচিত।
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3 style="margin:0 0 8px 0">Info</h3>
+            <p style="margin:0;color:var(--muted)">
+              এই সিস্টেমটি ডেমো-ফ্রন্টএন্ড; ডেটা ব্রাউজারের localStorage-এ রাখা হয়।
+            </p>
+          </div>
+        </div>
+
+        <section id="about" class="panel" style="margin-top:12px">
+          <h2>About Us</h2>
+          <p style="color:var(--muted)">
+            আমরা — Blood Donation Manager টিম। লক্ষ্য: দ্রুত এবং নির্ভরযোগ্যভাবে রক্তদাতা খুঁজে পাওয়া এবং দাতাদের প্রোফাইল ব্যবস্থাপনা সহজ করা।
+          </p>
+          <ul style="margin-top:8px;color:var(--muted)">
+            <li>ডোনাররা নিজেই তাদের তথ্য আপডেট করবে।</li>
+            <li>প্রোফাইল সহজেই share করা যাবে।</li>
+            <li>ডেমোতে পাসওয়ার্ড localStorage-এ; প্রোডাকশনে backend + encryption লাগবে।</li>
+          </ul>
+        </section>
+
+        <section id="contact" class="panel" style="margin-top:12px">
+          <h2>Contact Us</h2>
+          <p style="color:var(--muted)">আমাদের সাথে যোগাযোগ করুন:</p>
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> +8801xxxxxxxxx</li>
+            <li><strong>WhatsApp:</strong> +8801xxxxxxxxx</li>
+            <li><strong>Facebook:</strong> fb/amarRokto</li>
+            <li><strong>Email:</strong> support@Amarrokto.com</li>
+          </ul>
+        </section>
+
+      </div>
+    </main>
+
+    <footer style="text-align:center; color:var(--muted); margin-top:16px;">
+      © <span id="yr"></span> AMAR ROKTO
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

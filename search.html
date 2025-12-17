@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Search Donor - AMAR ROKTO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="app">
+    <header>
+      <a class="brand" href="index.html">
+        <div class="logo">
+          <img src="WhatsApp Image 2025-12-17 at 00.03.40_822dc5b3.jpg" width="50px" height="50px">
+        </div>
+        <div>
+          <div style="font-weight:800">AMAR ROKTO</div>
+          <div style="font-size:12px;color:var(--muted)">রক্তদাতা খুঁজুন • যোগ দিন • শেয়ার করুন</div>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="login.html">Log In</a>
+        <a class="active" href="search.html">Search Donor</a>
+      </nav>
+    </header>
+
+    <main class="main-grid">
+
+      <!-- Sidebar -->
+      <aside class="sidebar" style="width:340px">
+        <div class="panel">
+          <h3 style="margin:0">Search Donor</h3>
+          <p style="color:var(--muted);margin:6px 0 0 0">দ্রুত খুঁজুন — phone দিয়ে লগইন করলে Dashboard পাবে।</p>
+          <div style="margin-top:8px" class="searchbar">
+            <select id="sblood">
+              <option value="">All</option>
+              <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+              <option>O+</option><option>O-</option><option>AB+</option><option>AB-</option>
+            </select>
+            <input id="sloc" placeholder="City/Area"/>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <button class="btn primary" onclick="sideSearch()">Search</button>
+            <button class="btn light" onclick="loadAll()">All</button>
+          </div>
+          <div id="side-results" class="search-results" style="margin-top:10px"></div>
+        </div>
+
+        <div class="panel" style="margin-top:12px">
+          <h4 style="margin:0">Quick Demo</h4>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <button class="btn primary" onclick="seedDemo()">Load Demo</button>
+            <button class="btn light" onclick="clearData()">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>© <span id="yr"></span> AMAR ROKTO</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
